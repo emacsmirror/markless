@@ -10,3 +10,9 @@ Markless.el can be installed from "MELPA"(http://melpa.org/#/getting-started). O
 ::
 
 Markless.el supports a few customisations as well, which you can easily change with ``M-x customize-group markless``.
+
+
+# Contribution Policy
+This repository is a part of the Shirakumo Collective and as such follows its ''contribution policy''(link https://shirakumo.org/policy). Please read it before contributing issues tickets or patches.
+
+In particular, any code, art, documentation, or other kinds of contributions made fully, or in part, using large language models or generative models operated by or trained by third parties (such as OpenAI, Google, Microsoft, UZH, whatever) will be entirely and fully rejected.
